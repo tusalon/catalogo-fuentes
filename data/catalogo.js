@@ -1,6 +1,9 @@
 /* CATÁLOGO DE LETRAS — este es el único archivo que hay que tocar para añadir fuentes o combinaciones.
    Después de editarlo: node tools/comprobar.mjs  (ver README.md). */
 window.CATALOGO = {
+  /* Desde este número salen en el filtro «Nuevas». Súbelo al añadir otra tanda. */
+  nuevasDesde: 37,
+
   /* t = tipo: serif · sans · display · script · mono
      escala = ajuste de tamaño en las muestras (algunas letras se ven más chicas o más anchas) */
   fuentes: [
@@ -74,7 +77,88 @@ window.CATALOGO = {
     { n: "Space Mono", t: "mono", escala: 0.8 },
     { n: "JetBrains Mono", t: "mono", escala: 0.82 },
     { n: "Courier Prime", t: "mono", escala: 0.92 },
-    { n: "IBM Plex Mono", t: "mono", escala: 0.85 }
+    { n: "IBM Plex Mono", t: "mono", escala: 0.85 },
+
+    /* Segunda tanda */
+    { n: "Source Serif 4", t: "serif" },
+    { n: "Literata", t: "serif" },
+    { n: "Crimson Pro", t: "serif" },
+    { n: "Libre Bodoni", t: "serif" },
+    { n: "Rufina", t: "serif" },
+    { n: "Oranienbaum", t: "serif" },
+    { n: "Castoro", t: "serif" },
+    { n: "Petrona", t: "serif" },
+    { n: "Brygada 1918", t: "serif" },
+    { n: "Hedvig Letters Serif", t: "serif" },
+    { n: "Zilla Slab", t: "serif" },
+    { n: "Domine", t: "serif" },
+    { n: "Sorts Mill Goudy", t: "serif" },
+    { n: "Spectral", t: "serif" },
+    { n: "Source Sans 3", t: "sans" },
+    { n: "Cabin", t: "sans" },
+    { n: "Mulish", t: "sans" },
+    { n: "Rubik", t: "sans" },
+    { n: "Archivo", t: "sans" },
+    { n: "Hanken Grotesk", t: "sans" },
+    { n: "Nunito Sans", t: "sans" },
+    { n: "Albert Sans", t: "sans" },
+    { n: "Urbanist", t: "sans" },
+    { n: "Sora", t: "sans" },
+    { n: "Geist", t: "sans" },
+    { n: "Instrument Sans", t: "sans" },
+    { n: "Schibsted Grotesk", t: "sans" },
+    { n: "Onest", t: "sans" },
+    { n: "Kumbh Sans", t: "sans" },
+    { n: "Plus Jakarta Sans", t: "sans" },
+    { n: "Oswald", t: "display" },
+    { n: "Rye", t: "display" },
+    { n: "Alfa Slab One", t: "display" },
+    { n: "Grenze Gotisch", t: "display" },
+    { n: "Big Shoulders", t: "display" },
+    { n: "Calistoga", t: "display" },
+    { n: "Lobster", t: "display" },
+    { n: "Amatic SC", t: "display", escala: 1.3 },
+    { n: "Lilita One", t: "display" },
+    { n: "Marcellus SC", t: "display" },
+    { n: "Limelight", t: "display" },
+    { n: "DynaPuff", t: "display" },
+    { n: "Kalnia", t: "display" },
+    { n: "Funnel Display", t: "display" },
+    { n: "Forum", t: "display" },
+    { n: "Comfortaa", t: "display" },
+    { n: "Chango", t: "display", escala: 0.78 },
+    { n: "Cinzel Decorative", t: "display", escala: 0.88 },
+    { n: "Chewy", t: "display" },
+    { n: "Gabarito", t: "display" },
+    { n: "Bungee", t: "display", escala: 0.8 },
+    { n: "Monoton", t: "display", escala: 0.85 },
+    { n: "Dela Gothic One", t: "display" },
+    { n: "Staatliches", t: "display" },
+    { n: "Yellowtail", t: "script", escala: 1.1 },
+    { n: "Petit Formal Script", t: "script", escala: 0.92 },
+    { n: "Courgette", t: "script" },
+    { n: "Italianno", t: "script", escala: 1.45 },
+    { n: "Kalam", t: "script" },
+    { n: "Damion", t: "script", escala: 1.1 },
+    { n: "Alex Brush", t: "script", escala: 1.3 },
+    { n: "Corinthia", t: "script", escala: 1.6 },
+    { n: "Style Script", t: "script", escala: 1.2 },
+    { n: "Mr Dafoe", t: "script", escala: 1.1 },
+    { n: "Birthstone", t: "script", escala: 1.3 },
+    { n: "Grand Hotel", t: "script", escala: 1.15 },
+    { n: "Shadows Into Light", t: "script", escala: 1.05 },
+    { n: "Homemade Apple", t: "script", escala: 0.85 },
+    { n: "Cookie", t: "script", escala: 1.25 },
+    { n: "Niconne", t: "script", escala: 1.2 },
+    { n: "Tangerine", t: "script", escala: 1.6 },
+    { n: "Ms Madi", t: "script", escala: 1.1 },
+    { n: "Rochester", t: "script", escala: 1.15 },
+    { n: "Luxurious Script", t: "script", escala: 1.35 },
+    { n: "Fira Code", t: "mono", escala: 0.85 },
+    { n: "Geist Mono", t: "mono", escala: 0.85 },
+    { n: "Azeret Mono", t: "mono", escala: 0.8 },
+    { n: "Source Code Pro", t: "mono", escala: 0.85 },
+    { n: "Fragment Mono", t: "mono", escala: 0.85 }
   ],
 
   /* Textos de ejemplo por tipo de negocio (nombres inventados). *palabra* = se destaca. */
@@ -108,6 +192,26 @@ window.CATALOGO = {
       id: "natural", nombre: "Natural y dulces", ejemplo: "Dulce Añoranza",
       es: { ceja: "Hecho a mano", frase: "Sabor y calma, como en *casa*", texto: "Tartas, jabones y velas en pequeñas tandas, con ingredientes de temporada. Pide con dos días de antelación.", servicio: "Tarta de piña · 8 raciones", precio: "$22", boton: "Hacer pedido", detalle: "recién horneado" },
       en: { ceja: "Handmade", frase: "Flavour and calm, just like *home*", texto: "Cakes, soaps and candles in small batches, with seasonal ingredients. Order two days ahead.", servicio: "Pineapple cake · 8 slices", precio: "$22", boton: "Place order", detalle: "freshly baked" }
+    },
+    {
+      id: "barberia", nombre: "Barbería y tatuajes", ejemplo: "Barbería El Peñón",
+      es: { ceja: "Cortes · barba · tinta", frase: "Sal de aquí como *nuevo*", texto: "Cortes clásicos y modernos, arreglo de barba y toalla caliente. Con cita o por orden de llegada, de martes a sábado.", servicio: "Corte + barba · 45 min", precio: "$20", boton: "Pedir turno", detalle: "desde siempre" },
+      en: { ceja: "Cuts · beard · ink", frase: "Walk out feeling *new*", texto: "Classic and modern cuts, beard trims and hot towels. By appointment or walk-in, Tuesday to Saturday.", servicio: "Cut + beard · 45 min", precio: "$20", boton: "Book a chair", detalle: "since day one" }
+    },
+    {
+      id: "comida", nombre: "Comida y café", ejemplo: "Café La Niña",
+      es: { ceja: "Café · comida casera", frase: "El sabor de siempre, *recién* hecho", texto: "Desayunos, almuerzos y dulces de la casa. Todo preparado cada mañana: encarga por WhatsApp y recoge sin esperar.", servicio: "Menú del día", precio: "$12", boton: "Ver el menú", detalle: "como en casa" },
+      en: { ceja: "Coffee · home cooking", frase: "Old-time flavour, *freshly* made", texto: "Breakfast, lunch and homemade sweets. Everything is prepared each morning: order on WhatsApp and pick up with no wait.", servicio: "Daily menu", precio: "$12", boton: "See the menu", detalle: "like at home" }
+    },
+    {
+      id: "eventos", nombre: "Bodas y eventos", ejemplo: "Bodas Ángela & Iñaki",
+      es: { ceja: "Bodas · quince · fiestas", frase: "El día que *soñaste*, sin estrés", texto: "Decoración, flores y coordinación del gran día. Cuéntanos tu idea y la convertimos en un recuerdo para toda la vida.", servicio: "Decoración completa", precio: "$450", boton: "Pedir presupuesto", detalle: "sí, quiero" },
+      en: { ceja: "Weddings · parties", frase: "The day you *dreamed* of, stress-free", texto: "Décor, flowers and coordination for the big day. Tell us your idea and we’ll turn it into a lifelong memory.", servicio: "Full decoration", precio: "$450", boton: "Get a quote", detalle: "I do" }
+    },
+    {
+      id: "creativas", nombre: "Foto y creativas", ejemplo: "Estudio Muñoz",
+      es: { ceja: "Fotografía y diseño", frase: "Tu historia, *bien* contada", texto: "Sesiones de retrato, producto y eventos. Entregamos las fotos editadas en una semana, listas para tus redes.", servicio: "Sesión de retrato · 1 h", precio: "$90", boton: "Agendar sesión", detalle: "luz natural" },
+      en: { ceja: "Photography & design", frase: "Your story, told *well*", texto: "Portrait, product and event sessions. Edited photos delivered within a week, ready for your social media.", servicio: "Portrait session · 1 h", precio: "$90", boton: "Schedule", detalle: "natural light" }
     }
   ],
 
@@ -121,7 +225,9 @@ window.CATALOGO = {
     miel:   { claro: ["#fbf6ec", "#ffffff", "#2b2013", "#6b5b45", "#8a5312", "#ffffff"], oscuro: ["#1a140c", "#261d12", "#f8efdf", "#c6b494", "#f0bc6e", "#2a1a04"] },
     chicle: { claro: ["#fff3f8", "#ffffff", "#2b1022", "#6e4a61", "#b81d67", "#ffffff"], oscuro: ["#1d0a16", "#2b1222", "#ffeaf4", "#d3a9c1", "#ff8cc2", "#2b0317"] },
     lila:   { claro: ["#f7f4fd", "#ffffff", "#221a38", "#5e5478", "#5b3cc4", "#ffffff"], oscuro: ["#141024", "#201a36", "#efeafd", "#b6add4", "#c0adff", "#190f3d"] },
-    coral:  { claro: ["#fff5f0", "#ffffff", "#2a1a14", "#6e5449", "#b0401f", "#ffffff"], oscuro: ["#1d120e", "#2b1c16", "#fdeee7", "#cfb0a2", "#ff9f7d", "#2d0d02"] }
+    coral:  { claro: ["#fff5f0", "#ffffff", "#2a1a14", "#6e5449", "#b0401f", "#ffffff"], oscuro: ["#1d120e", "#2b1c16", "#fdeee7", "#cfb0a2", "#ff9f7d", "#2d0d02"] },
+    tinta:  { claro: ["#f5f1ea", "#ffffff", "#171412", "#5d554d", "#8c1c13", "#ffffff"], oscuro: ["#0f0d0c", "#1c1917", "#f3ede4", "#b9afa3", "#ff8a7a", "#2a0603"] },
+    vino:   { claro: ["#faf5f3", "#ffffff", "#2a1620", "#69525c", "#7b2d4e", "#ffffff"], oscuro: ["#1a0f14", "#281920", "#f8ecef", "#c6adb6", "#eba6c0", "#2e0a1a"] }
   },
 
   /* titulo / texto / detalle: f = fuente, w = peso. texto.b = peso del botón.
@@ -169,6 +275,44 @@ window.CATALOGO = {
     { id: 33, nombre: "Miel", grupo: "natural", paleta: "miel", idea: "Tradicional y apetecible.", titulo: { f: "Libre Caslon Display", w: 400 }, texto: { f: "Lato", w: 400, b: 700 }, detalle: { f: "Dancing Script", w: 500 } },
     { id: 34, nombre: "Brisa", grupo: "natural", paleta: "cielo", idea: "Muy ligera; el título solo en grande.", titulo: { f: "Poiret One", w: 400 }, texto: { f: "Karla", w: 400, b: 700 }, detalle: null },
     { id: 35, nombre: "Horno", grupo: "natural", paleta: "coral", idea: "Casera y simpática.", titulo: { f: "Alice", w: 400 }, texto: { f: "Nunito", w: 400, b: 700 }, detalle: { f: "Satisfy", w: 400 } },
-    { id: 36, nombre: "Jardín", grupo: "natural", paleta: "salvia", idea: "Floristerías y detalles hechos a mano.", titulo: { f: "Gilda Display", w: 400 }, texto: { f: "Figtree", w: 400, b: 600 }, detalle: { f: "Parisienne", w: 400 } }
+    { id: 36, nombre: "Jardín", grupo: "natural", paleta: "salvia", idea: "Floristerías y detalles hechos a mano.", titulo: { f: "Gilda Display", w: 400 }, texto: { f: "Figtree", w: 400, b: 600 }, detalle: { f: "Parisienne", w: 400 } },
+
+    /* Segunda tanda */
+    { id: 37, nombre: "Navaja", grupo: "barberia", paleta: "mono", idea: "Directa y masculina, de barbería actual.", titulo: { f: "Oswald", w: 600, may: true }, texto: { f: "Source Sans 3", w: 400, b: 700 }, detalle: null },
+    { id: 38, nombre: "Forajido", grupo: "barberia", paleta: "miel", idea: "Del oeste, barbería clásica.", titulo: { f: "Rye", w: 400 }, texto: { f: "Zilla Slab", w: 400, b: 700 }, detalle: null },
+    { id: 39, nombre: "Bigote", grupo: "barberia", paleta: "tinta", idea: "Retro de los años 50.", titulo: { f: "Alfa Slab One", w: 400 }, texto: { f: "Cabin", w: 400, b: 700 }, detalle: { f: "Yellowtail", w: 400 } },
+    { id: 40, nombre: "Ancla", grupo: "barberia", paleta: "tinta", idea: "Gótica: tatuajes y estudios de tinta.", titulo: { f: "Grenze Gotisch", w: 700 }, texto: { f: "Archivo", w: 400, b: 700 }, detalle: null },
+    { id: 41, nombre: "Caballero", grupo: "barberia", paleta: "oro", idea: "Barbería elegante, de traje.", titulo: { f: "Libre Bodoni", w: 700, em: true }, texto: { f: "Mulish", w: 400, b: 700 }, detalle: { f: "Petit Formal Script", w: 400 } },
+    { id: 42, nombre: "Acero", grupo: "barberia", paleta: "mono", idea: "Industrial, con precios técnicos.", titulo: { f: "Big Shoulders", w: 800, may: true }, texto: { f: "Hanken Grotesk", w: 400, b: 700 }, detalle: { f: "Fira Code", w: 500, precio: true } },
+    { id: 43, nombre: "Espresso", grupo: "comida", paleta: "miel", idea: "Cafetería cálida.", titulo: { f: "Calistoga", w: 400 }, texto: { f: "Rubik", w: 400, b: 600 }, detalle: { f: "Courgette", w: 400 } },
+    { id: 44, nombre: "Sazón", grupo: "comida", paleta: "coral", idea: "Comida casera y alegre.", titulo: { f: "Lobster", w: 400 }, texto: { f: "Cabin", w: 400, b: 700 }, detalle: null },
+    { id: 45, nombre: "Mantel", grupo: "comida", paleta: "vino", idea: "Restaurante de mesa puesta.", titulo: { f: "Rufina", w: 700 }, texto: { f: "Mulish", w: 400, b: 700 }, detalle: { f: "Italianno", w: 400 } },
+    { id: 46, nombre: "Pizarra", grupo: "comida", paleta: "salvia", idea: "Como el menú escrito con tiza.", titulo: { f: "Amatic SC", w: 700 }, texto: { f: "Cabin", w: 400, b: 600 }, detalle: { f: "Kalam", w: 400 } },
+    { id: 47, nombre: "Mango", grupo: "comida", paleta: "coral", idea: "Comida rápida, batidos y helados.", titulo: { f: "Lilita One", w: 400 }, texto: { f: "Rubik", w: 400, b: 700 }, detalle: { f: "Damion", w: 400 } },
+    { id: 48, nombre: "Comanda", grupo: "comida", paleta: "tinta", idea: "Carta ordenada, precios claros.", titulo: { f: "Domine", w: 700 }, texto: { f: "Archivo", w: 400, b: 600 }, detalle: { f: "DM Mono", w: 500, precio: true } },
+    { id: 49, nombre: "Alianza", grupo: "eventos", paleta: "oro", idea: "Invitación de boda clásica.", titulo: { f: "Marcellus SC", w: 400 }, texto: { f: "Crimson Pro", w: 400, b: 600 }, detalle: { f: "Alex Brush", w: 400 } },
+    { id: 50, nombre: "Encaje", grupo: "eventos", paleta: "vino", idea: "Romántica y refinada.", titulo: { f: "Castoro", w: 400, em: true }, texto: { f: "Albert Sans", w: 400, b: 600 }, detalle: { f: "Corinthia", w: 700 } },
+    { id: 51, nombre: "Gatsby", grupo: "eventos", paleta: "oro", idea: "Fiesta años 20, de noche.", titulo: { f: "Limelight", w: 400 }, texto: { f: "Mulish", w: 400, b: 700 }, detalle: null },
+    { id: 52, nombre: "Vals", grupo: "eventos", paleta: "vino", idea: "El nombre en manuscrita: quinces y bodas.", titulo: { f: "Style Script", w: 400 }, texto: { f: "Montserrat", w: 400, b: 600 }, detalle: null },
+    { id: 53, nombre: "Azahar", grupo: "eventos", paleta: "salvia", idea: "Boda de jardín, fresca.", titulo: { f: "Petrona", w: 500, em: true }, texto: { f: "Urbanist", w: 400, b: 600 }, detalle: { f: "Birthstone", w: 400 } },
+    { id: 54, nombre: "Confeti", grupo: "eventos", paleta: "lila", idea: "Cumpleaños infantiles y sorpresas.", titulo: { f: "DynaPuff", w: 600 }, texto: { f: "Nunito Sans", w: 400, b: 700 }, detalle: { f: "Grand Hotel", w: 400 } },
+    { id: 55, nombre: "Lente", grupo: "creativas", paleta: "mono", idea: "Título moderno con texto de revista.", titulo: { f: "Schibsted Grotesk", w: 800 }, texto: { f: "Source Serif 4", w: 400, b: 600 }, detalle: null },
+    { id: 56, nombre: "Revelado", grupo: "creativas", paleta: "mono", idea: "Serif actual y detalles en mono.", titulo: { f: "Hedvig Letters Serif", w: 400 }, texto: { f: "Geist", w: 400, b: 600 }, detalle: { f: "Geist Mono", w: 400, precio: true } },
+    { id: 57, nombre: "Boceto", grupo: "creativas", paleta: "miel", idea: "De autora, con notas a mano.", titulo: { f: "Kalnia", w: 500 }, texto: { f: "Onest", w: 400, b: 600 }, detalle: { f: "Shadows Into Light", w: 400 } },
+    { id: 58, nombre: "Collage", grupo: "creativas", paleta: "lila", idea: "Atrevida, de agencia creativa.", titulo: { f: "Funnel Display", w: 700 }, texto: { f: "Hanken Grotesk", w: 400, b: 700 }, detalle: { f: "Homemade Apple", w: 400 } },
+    { id: 59, nombre: "Marco", grupo: "creativas", paleta: "oro", idea: "Discreta para que manden las fotos.", titulo: { f: "Forum", w: 400 }, texto: { f: "Kumbh Sans", w: 400, b: 600 }, detalle: null },
+    { id: 60, nombre: "Enfoque", grupo: "creativas", paleta: "cielo", idea: "Profesional y muy actual.", titulo: { f: "Plus Jakarta Sans", w: 800 }, texto: { f: "Plus Jakarta Sans", w: 400, b: 600 }, detalle: { f: "Azeret Mono", w: 500, precio: true } },
+    { id: 61, nombre: "Orquídea", grupo: "unas", paleta: "vino", idea: "Sofisticada, en tonos vino.", titulo: { f: "Oranienbaum", w: 400 }, texto: { f: "Albert Sans", w: 400, b: 600 }, detalle: { f: "Italianno", w: 400 } },
+    { id: 62, nombre: "Algodón", grupo: "unas", paleta: "chicle", idea: "Redonda, tierna y juvenil.", titulo: { f: "Comfortaa", w: 700 }, texto: { f: "Nunito Sans", w: 400, b: 700 }, detalle: { f: "Cookie", w: 400 } },
+    { id: 63, nombre: "Semilla", grupo: "educadoras", paleta: "salvia", idea: "Lectura larga y serena.", titulo: { f: "Literata", w: 700, em: true }, texto: { f: "Mulish", w: 400, b: 700 }, detalle: { f: "Kalam", w: 700 } },
+    { id: 64, nombre: "Cometa", grupo: "educadoras", paleta: "coral", idea: "Alegre, para primaria.", titulo: { f: "Gabarito", w: 800 }, texto: { f: "Nunito Sans", w: 400, b: 700 }, detalle: { f: "Amatic SC", w: 700 } },
+    { id: 65, nombre: "Percha", grupo: "tiendas", paleta: "lila", idea: "Tienda online moderna.", titulo: { f: "Sora", w: 700 }, texto: { f: "Instrument Sans", w: 400, b: 600 }, detalle: null },
+    { id: 66, nombre: "Rocola", grupo: "tiendas", paleta: "coral", idea: "Tienda retro o de segunda mano.", titulo: { f: "Chango", w: 400 }, texto: { f: "Cabin", w: 400, b: 700 }, detalle: { f: "Yellowtail", w: 400 } },
+    { id: 67, nombre: "Marfil", grupo: "elegante", paleta: "oro", idea: "Ligera y editorial.", titulo: { f: "Crimson Pro", w: 400, em: true }, texto: { f: "Instrument Sans", w: 400, b: 600 }, detalle: null },
+    { id: 68, nombre: "Ópalo", grupo: "elegante", paleta: "vino", idea: "Ornamental, con mucho adorno en el título.", titulo: { f: "Cinzel Decorative", w: 700 }, texto: { f: "Mulish", w: 400, b: 600 }, detalle: null },
+    { id: 69, nombre: "Burbuja", grupo: "juvenil", paleta: "chicle", idea: "Cómic, muy desenfadada.", titulo: { f: "Chewy", w: 400 }, texto: { f: "Nunito Sans", w: 400, b: 800 }, detalle: null },
+    { id: 70, nombre: "Arcade", grupo: "juvenil", paleta: "lila", idea: "De cartel luminoso.", titulo: { f: "Bungee", w: 400 }, texto: { f: "Rubik", w: 400, b: 700 }, detalle: null },
+    { id: 71, nombre: "Lavanda", grupo: "natural", paleta: "lila", idea: "Cosmética artesanal.", titulo: { f: "Brygada 1918", w: 500, em: true }, texto: { f: "Cabin", w: 400, b: 600 }, detalle: { f: "Niconne", w: 400 } },
+    { id: 72, nombre: "Trigo", grupo: "natural", paleta: "miel", idea: "Panadería y productos de granja.", titulo: { f: "Source Serif 4", w: 700 }, texto: { f: "Source Sans 3", w: 400, b: 600 }, detalle: { f: "Homemade Apple", w: 400 } }
   ]
 };

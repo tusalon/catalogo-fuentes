@@ -1,6 +1,6 @@
 # Catálogo de letras · LR Agency
 
-Para elegir entre los dos qué letras lleva cada web. Son **36 combinaciones** (título + texto + detalle) en 6 estilos y **67 fuentes sueltas** (serif, sans, display, manuscrita y mono), todas de Google Fonts y libres para uso comercial.
+Para elegir entre los dos qué letras lleva cada web. Son **72 combinaciones** (título + texto + detalle) en 10 estilos y **146 fuentes sueltas** (serif, sans, display, manuscrita y mono), todas de Google Fonts y libres para uso comercial.
 
 ## Cómo abrirlo
 
@@ -10,7 +10,7 @@ Para elegir entre los dos qué letras lleva cada web. Son **36 combinaciones** (
 ## Cómo elegir
 
 1. Escribe arriba el **nombre del negocio**. Se ve al momento en todas.
-2. Filtra por estilo: Uñas y belleza, Educadoras, Tiendas, Elegante y minimal, Juvenil, Natural y dulces.
+2. Filtra por estilo: Uñas y belleza, Educadoras, Tiendas, Elegante y minimal, Juvenil, Natural y dulces, Barbería y tatuajes, Comida y café, Bodas y eventos, Foto y creativas. **Nuevas** enseña solo la última tanda.
 3. Cambia entre **ES / EN** y entre **claro / oscuro**.
 4. Toca el **corazón** en las que te gusten.
 5. Abajo, **WhatsApp** (o **Copiar**) para mandar la lista.
@@ -39,10 +39,10 @@ Todo está en [`data/catalogo.js`](data/catalogo.js).
 { n: "Yellowtail", t: "script", escala: 1.2 },  // escala: si se ve chica o grande
 ```
 
-**Una combinación nueva:** añade una línea al final de `combos`, con el siguiente número libre:
+**Una combinación nueva:** añade una línea al final de `combos`, con el siguiente número libre (si es una tanda grande, sube también `nuevasDesde`):
 
 ```js
-{ id: 37, nombre: "Coral", grupo: "tiendas", paleta: "coral", idea: "Para qué sirve.",
+{ id: 73, nombre: "Coral", grupo: "tiendas", paleta: "coral", idea: "Para qué sirve.",
   titulo: { f: "Fraunces", w: 600, em: true },
   texto:  { f: "Karla", w: 400, b: 700 },     // b = peso del botón
   detalle: { f: "Caveat", w: 500 } },         // o null
@@ -62,9 +62,13 @@ Luego guarda el cambio en git (incluye `data/licencias.js`).
 
 ## Licencias
 
-No se dan por supuestas: `tools/comprobar.mjs` lee, para cada fuente, `METADATA.pb` y el texto de licencia en el repositorio oficial [google/fonts](https://github.com/google/fonts). Hoy: 66 con **SIL Open Font License 1.1** y 1 con **Apache 2.0** (Satisfy). Las dos permiten usarlas en webs de clientas, logotipos e impresos. Con la OFL, lo que no se puede es vender el archivo de la fuente por sí solo, y si se modifica hay que mantener la licencia. Cada ficha enlaza el texto de su licencia.
+No se dan por supuestas: `tools/comprobar.mjs` lee, para cada fuente, `METADATA.pb` y el texto de licencia en el repositorio oficial [google/fonts](https://github.com/google/fonts). Hoy: 141 con **SIL Open Font License 1.1** y 5 con **Apache 2.0**. Las dos permiten usarlas en webs de clientas, logotipos e impresos. Con la OFL, lo que no se puede es vender el archivo de la fuente por sí solo, y si se modifica hay que mantener la licencia. Cada ficha enlaza el texto de su licencia.
 
 Para usar una fuente que no sea de Google Fonts habría que revisar su licencia a mano; el script la rechaza.
+
+### Fontshare: fuera del catálogo
+
+Sus fuentes propias son gratis y bonitas, pero su licencia ([ITF Free Font License 2.0](https://www.fontshare.com/licenses/itf-ffl), leída el 22/12/2026) no permite ofrecerlas a terceros a través de una web o herramienta de diseño como letras que puedan probar, que es justo lo que hace este catálogo una vez publicado. También dice que cada tercero que quiera usar la fuente tiene que conseguirla él en Fontshare. **No añadirlas aquí.** Si algún día queremos una para una web concreta, leer antes esa licencia.
 
 ## Publicar (pendiente de decidir)
 

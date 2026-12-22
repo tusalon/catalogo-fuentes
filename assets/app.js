@@ -245,6 +245,7 @@
     if (estado.vista === "letras") return C.fuentes.filter(function (f) { return estado.tipo === "todos" || f.t === estado.tipo; });
     return C.combos.filter(function (c) {
       if (estado.grupo === "todos") return true;
+      if (estado.grupo === "nuevas") return c.id >= C.nuevasDesde;
       if (estado.grupo === "favs") return estado.favs.indexOf(c.id) >= 0;
       if (estado.grupo === "recibidas") return estado.recibidas.indexOf(c.id) >= 0;
       return c.grupo === estado.grupo;
@@ -273,7 +274,7 @@
     var enLetras = estado.vista === "letras";
     var lista = enLetras
       ? [["todos", "Todas"]].concat(Object.keys(TIPOS).map(function (k) { return [k, TIPOS[k]]; }))
-      : [["todos", "Todas"]].concat(C.grupos.map(function (g) { return [g.id, g.nombre]; }), [["favs", "Mis favoritas"]]);
+      : [["todos", "Todas"], ["nuevas", "Nuevas"]].concat(C.grupos.map(function (g) { return [g.id, g.nombre]; }), [["favs", "Mis favoritas"]]);
     if (!enLetras && estado.recibidas.length) lista.push(["recibidas", "Las que me enviaron"]);
     lista.forEach(function (par) {
       var b = boton("", par[1], function () { if (enLetras) estado.tipo = par[0]; else estado.grupo = par[0]; refrescar(); });

@@ -4,8 +4,8 @@ Para elegir entre los dos qué letras lleva cada web. Son **72 combinaciones** (
 
 ## Cómo abrirlo
 
-- **En el ordenador:** abre `index.html` (necesita internet para cargar las letras).
-- **En el teléfono:** todavía no está publicado. Ver «Publicar».
+- **En el teléfono o el ordenador:** **https://tusalon.github.io/catalogo-fuentes/**
+- **Sin publicar** (para probar cambios): abre `index.html` (necesita internet para cargar las letras).
 
 ## Cómo elegir
 
@@ -16,7 +16,7 @@ Para elegir entre los dos qué letras lleva cada web. Son **72 combinaciones** (
 5. Abajo, **WhatsApp** (o **Copiar**) para mandar la lista.
 6. Quien la recibe abre el enlace y ve marcadas tus elecciones. Cuando marca las suyas, las que están en las dos salen como **«¡Coinciden!»**.
 
-> El enlace para ver las favoritas solo se añade al mensaje cuando el catálogo está publicado (https). En local se envían los números y nombres.
+> Desde la web publicada, el mensaje lleva además el enlace para ver las favoritas. Abriendo el archivo en local solo lleva números y nombres.
 
 Cada combinación tiene **número y nombre** («la 7», «Cuaderno») para decirlo por WhatsApp.
 
@@ -70,9 +70,15 @@ Para usar una fuente que no sea de Google Fonts habría que revisar su licencia 
 
 Sus fuentes propias son gratis y bonitas, pero su licencia ([ITF Free Font License 2.0](https://www.fontshare.com/licenses/itf-ffl), leída el 22/12/2026) no permite ofrecerlas a terceros a través de una web o herramienta de diseño como letras que puedan probar, que es justo lo que hace este catálogo una vez publicado. También dice que cada tercero que quiera usar la fuente tiene que conseguirla él en Fontshare. **No añadirlas aquí.** Si algún día queremos una para una web concreta, leer antes esa licencia.
 
-## Publicar (pendiente de decidir)
+## Publicar
 
-Para verlo desde el teléfono: GitHub Pages en la cuenta `tusalon`. En el plan gratuito el repositorio tiene que ser **público**. No contiene datos de clientas (los nombres de ejemplo son inventados) y la página pide a los buscadores que no la indexen.
+Está en GitHub Pages (repositorio público `tusalon/catalogo-fuentes`, rama `main`). Al subir un cambio se actualiza solo en uno o dos minutos:
+
+```bash
+git push
+```
+
+Como es público: **no meter nombres, fotos ni datos de clientas.** Los nombres de ejemplo son inventados y la página pide a los buscadores que no la indexen.
 
 ## Archivos
 

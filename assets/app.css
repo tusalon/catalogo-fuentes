@@ -50,7 +50,7 @@ body { background: var(--bg); color: var(--ink); font: 16px/1.5 var(--ui); paddi
 
 .recibidas { margin-top: 8px; }
 .recibidas > p { padding: 14px 16px; border: 2px solid var(--fav); border-radius: 16px 16px 0 0; border-bottom: 0; background: var(--panel); }
-.recibidas .fila { display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 14px; border: 2px solid var(--fav); border-top: 0; border-radius: 0 0 16px 16px; background: var(--panel); }
+.recibidas .fila { margin-top: -1px; display: flex; flex-wrap: wrap; gap: 8px; padding: 0 16px 14px; border: 2px solid var(--fav); border-top: 0; border-radius: 0 0 16px 16px; background: var(--panel); }
 
 .lista { display: grid; grid-template-columns: minmax(0, 1fr); gap: 20px; padding-block: 14px; align-items: start; }
 @media (min-width: 720px) { .lista { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="color-scheme" content="light dark">
+  <title>Catálogo de letras · LR Agency</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23141414'/%3E%3Ctext x='16' y='23' font-family='Georgia' font-size='19' text-anchor='middle' fill='%23fff'%3EAa%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="assets/app.css">
+</head>
+<body>
+  <header class="intro">
+    <p class="intro-ceja">LR Agency</p>
+    <h1>Catálogo de letras</h1>
+    <p>Escribe el nombre de un negocio, marca con el corazón las que te gusten y envía tu elección por WhatsApp.</p>
+  </header>
+
+  <div class="barra">
+    <label class="oculto" for="nombre">Nombre del negocio</label>
+    <input id="nombre" type="text" maxlength="60" autocomplete="off" placeholder="Nombre del negocio…">
+    <button type="button" id="idioma" class="btn" aria-label="Cambiar idioma de los ejemplos">ES</button>
+    <button type="button" id="tema" class="btn" aria-label="Cambiar entre claro y oscuro">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg>
+    </button>
+  </div>
+
+  <nav class="pestanas" aria-label="Qué ver">
+    <button type="button" data-vista="combos" aria-pressed="true">Combinaciones</button>
+    <button type="button" data-vista="letras" aria-pressed="false">Letras sueltas</button>
+  </nav>
+
+  <div class="chips" id="chips" role="group" aria-label="Filtrar"></div>
+
+  <aside class="recibidas" id="recibidas" hidden>
+    <p id="recibidas-texto"></p>
+    <div class="fila">
+      <button type="button" class="btn lleno" id="ver-recibidas">Ver solo esas</button>
+      <button type="button" class="btn" id="cerrar-recibidas">Cerrar aviso</button>
+    </div>
+  </aside>
+
+  <main id="lista" class="lista" aria-live="polite"></main>
+  <p id="vacio" class="vacio" hidden></p>
+
+  <footer class="pie">
+    <p>Todas las fuentes vienen de Google Fonts con licencia libre para uso comercial. <span id="comprobado"></span></p>
+  </footer>
+
+  <div class="favbar" id="favbar" hidden>
+    <button type="button" class="btn" id="ver-favs" aria-pressed="false"></button>
+    <a class="btn lleno" id="enviar-wa" target="_blank" rel="noopener">WhatsApp</a>
+    <button type="button" class="btn" id="copiar-favs">Copiar</button>
+  </div>
+
+  <div class="aviso" id="aviso" role="status" hidden></div>
+  <noscript><p class="vacio">Este catálogo necesita JavaScript.</p></noscript>
+
+  <script src="data/catalogo.js"></script>
+  <script src="data/licencias.js"></script>
+  <script src="assets/fontcss.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
